@@ -1,0 +1,52 @@
+===Опис проблеми, вирішенню якої буде присвячена курсова робота===
+Оскільки історія це галузь, яка мене цікавить то тематика дослідження буде стосуватися історії УГКЦ.  Найбільш доступними та простими для дослідження історичними документами, на мою думку, є шематизми . 
+===Вимога на систему===
+''' Спонсор проекту (Project Sponsor) '''
+*Ільчиняк Арсен
+----
+''' Бізнес потреба (Business Need) '''
+*Зробити легкодоступною інформацію щодо землетрусів серед широкого кола людей.
+*Розробити модуль передбачення шансу землетрусу в тій чи іншій точці землі.
+*Зроблення аналізу по статистиці землетрусів протягом останнього часу.
+----
+''' Бізнес вимоги (Business Requirements)'''
+*Міститься більшість інформації про землетруси.
+*Підтримується можливість пошуку по всій інформації.
+*Формуються звіти:
+**по роках,
+**по даті, 
+**по періоду.
+----
+''' Бізнес вигоди (користь) (Business Value)'''
+*Карта дозволить науковця детальніше і точніше дослідити можливі в майбутньому місця 
+появи землетрусів і зрозуміти чому виникали колись і можливості запобігти самій трагедії
+*Зросте швидкість і доступність інформації.
+----
+''' Питання та обмеження (Special Issues or Constraints)'''
+*Робота повинна бути виконана до 12 травня 2019 р.
+*З даного ресурсу неможливо зчитати за один раз більше 1 місяця інформації про землетруси, тому карта має бути поділена по певним параметрам.
+===Опис функціональних можливостей API===
+URL
+https://earthquake.usgs.gov/fdsnws/event/1/[METHOD[?PARAMETERS]]
+Methods
+application.json
+request known enumerated parameter values for the interface.
+	https://earthquake.usgs.gov/fdsnws/event/1/application.json
+application.wadl
+request WADL for the interface.
+	https://earthquake.usgs.gov/fdsnws/event/1/application.wadl
+catalogs
+request available catalogs.
+	https://earthquake.usgs.gov/fdsnws/event/1/catalogs
+contributors
+request available contributors
+	https://earthquake.usgs.gov/fdsnws/event/1/contributors
+count
+to perform a count on a data request. Count uses the same parameters as the query method, and is availablein these formats: plain text (default), geojson, and xml.
+	https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson
+	https://earthquake.usgs.gov/fdsnws/event/1/count?starttime=2014-01-01&endtime=2014-01-02
+query
+to submit a data request. See the parameters section for supported url parameters.
+	https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2014-01-01&endtime=2014-01-02
+	https://earthquake.usgs.gov/fdsnws/event/1/query?format=xml&starttime=2014-01-01&endtime=2014-01-02&minmagnitude=5
+=== ===
