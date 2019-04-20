@@ -7,5 +7,5 @@
 [[https://user-images.githubusercontent.com/43439005/56460193-914de400-63a7-11e9-934f-5a706e33d41c.png]]
 
 ===UML diagram for both ADT and other classes===
-[[https://user-images.githubusercontent.com/43439005/56460995-222abc80-63b4-11e9-972a-bbda0cac8b47.png]]
+[[https://user-images.githubusercontent.com/43439005/56461002-2fe04200-63b4-11e9-8af4-add1cb62a4f6.png]]
 
