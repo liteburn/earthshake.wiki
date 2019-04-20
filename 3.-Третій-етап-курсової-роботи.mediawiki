@@ -37,9 +37,9 @@
 [[https://user-images.githubusercontent.com/43439005/56460237-39fc4380-63a8-11e9-8a84-845672b7c6e1.png]]
 
 ===UML diagram of ADT(LinkedList,  hashing: separate chaining)===
-[[https://user-images.githubusercontent.com/43439005/56460193-914de400-63a7-11e9-934f-5a706e33d41c.png]]
+[[https://user-images.githubusercontent.com/43439005/56461520-20192b80-63bd-11e9-9f14-66cafeb41810.png]]
 
 ===UML diagram for both ADT and other classes===
-[[https://user-images.githubusercontent.com/43439005/56461002-2fe04200-63b4-11e9-8af4-add1cb62a4f6.png]]
+[[https://user-images.githubusercontent.com/43439005/56461522-21e2ef00-63bd-11e9-8225-6beb6288a342.png]]
 
 
