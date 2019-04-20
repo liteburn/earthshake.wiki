@@ -37,7 +37,7 @@
 '''Принцип взаємодії структури з іншими'''
 *Екземплярами класу Node є екземпляри класу Earthquake, тому й елементами LinkedList.
 *Екземплярами класу Dct є LinkedList
-*Клас Map використовується класом Dct для побудови карти
+*Клас Map приймає елемти класу LinkedList, для побудови карти
 ===UML diagram of classes===
 [[https://user-images.githubusercontent.com/43439005/56460237-39fc4380-63a8-11e9-8a84-845672b7c6e1.png]]
 
