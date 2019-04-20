@@ -1,1 +1,1 @@
-![UML diagram of classes](https://www.draw.io/#G1HHkmqtOReVNaiet9xhiCSS9NO9mSL0Zu))
+![UML diagram of classes](https://drive.google.com/open?id=1HHkmqtOReVNaiet9xhiCSS9NO9mSL0Zu)
