@@ -1,1 +1,0 @@
-{{https://drive.google.com/file/d/1NWWqIz1oOgnTQHcbFTb3PgspYQLaaUUb/view|UML diagram of classes }}
